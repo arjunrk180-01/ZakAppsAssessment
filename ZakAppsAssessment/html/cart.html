@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOKICHI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="left-items">
+            <span>USD <i class="fa-solid fa-chevron-down"></i></span>
+            <a href="https://www.google.com/maps" target="_blank"><span><i class="fa-solid fa-location-dot"></i> Stores</span></a>
+        </div>
+        <div class="right-items">Login/ Register</div>
+    </header>
+
+    <nav class="navbar">
+        <div class="logo"><a href="/html/index.html">ABOKICHI</a></div>
+        <ul class="nav-links">
+            <li><a href="/html/products.html">Shop</a></li>
+            <li><a href="#our-story">Our story</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#search"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#wishlist"><i class="fa-regular fa-heart"></i></a>
+            <a href="/html/cart.html">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count visible" id="cartCount">3</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="hero-banner">
+        <div class="hero-inner">
+            <div class="hero-title">SHOPPING CART</div>
+        </div>
+    </div>
+
+    <div class="container cart-page">
+        <h1 class="page-title">Your Cart <span class="count">(3 items)</span></h1>
+
+        <div class="cart-layout">
+            <section class="cart-items-wrap">
+                <article class="cart-item" data-price="135.00" data-qty="1">
+                    <div class="cart-item-media">
+                        <a href="/html/product1.html">
+                            <img src="/assets/product-img1.png" alt="OKAZU Lovers Set Placeholder">
+                        </a>
+                    </div>
+                    <div class="cart-item-details">
+                        <a href="/html/product1.html" class="cart-item-title">OKAZU Lovers Set (230mL/12 jars)</a>
+                        <div class="cart-item-meta">
+                            <span class="meta-label">Type:</span> <span class="meta-value">Okazu</span>
+                            <span class="meta-label">Weight:</span> <span class="meta-value">2.76 kg</span>
+                        </div>
+                        <div class="cart-item-price-mobile">
+                            <span class="cart-item-price">$135.00</span>
+                        </div>
+                    </div>
+                    <div class="cart-item-qty">
+                        <div class="quantity-control">
+                            <button class="qty-minus" aria-label="Decrease quantity">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" readonly>
+                            <button class="qty-plus" aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+                    <div class="cart-item-total">
+                        <span class="total-price" data-subtotal="135.00">$135.00</span>
+                    </div>
+                    <button class="cart-item-remove" aria-label="Remove item">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </article>
+
+                <article class="cart-item" data-price="34.00" data-qty="2">
+                    <div class="cart-item-media">
+                        <a href="/html/product4.html">
+                            <img src="/assets/product-img4.png" alt="ABO Matcha Placeholder">
+                        </a>
+                    </div>
+                    <div class="cart-item-details">
+                        <a href="/html/product4.html" class="cart-item-title">ABO Matcha: Uji matcha, Organic, Ceremonial grade</a>
+                        <div class="cart-item-meta">
+                            <span class="meta-label">Type:</span> <span class="meta-value">Matcha</span>
+                            <span class="meta-label">Weight:</span> <span class="meta-value">30g (1.06 oz)</span>
+                        </div>
+                        <div class="cart-item-price-mobile">
+                            <span class="cart-item-price">$34.00</span>
+                        </div>
+                    </div>
+                    <div class="cart-item-qty">
+                        <div class="quantity-control">
+                            <button class="qty-minus" aria-label="Decrease quantity">-</button>
+                            <input type="number" class="qty-input" value="2" min="1" readonly>
+                            <button class="qty-plus" aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+                    <div class="cart-item-total">
+                        <span class="total-price" data-subtotal="68.00">$68.00</span>
+                    </div>
+                    <button class="cart-item-remove" aria-label="Remove item">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </article>
+
+                <article class="cart-item" data-price="19.99" data-qty="1">
+                    <div class="cart-item-media">
+                        <a href="/html/product3.html">
+                            <img src="/assets/product-img3.png" alt="Instant Miso Soup Placeholder">
+                        </a>
+                    </div>
+                    <div class="cart-item-details">
+                        <a href="/html/product3.html" class="cart-item-title">Instant Miso Soup Tasting Set with 4 Flavors</a>
+                        <div class="cart-item-meta">
+                            <span class="meta-label">Type:</span> <span class="meta-value">Miso Soup</span>
+                            <span class="meta-label">Weight:</span> <span class="meta-value">180g (approx)</span>
+                        </div>
+                        <div class="cart-item-price-mobile">
+                            <span class="cart-item-price">$19.99</span>
+                        </div>
+                    </div>
+                    <div class="cart-item-qty">
+                        <div class="quantity-control">
+                            <button class="qty-minus" aria-label="Decrease quantity">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" readonly>
+                            <button class="qty-plus" aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+                    <div class="cart-item-total">
+                        <span class="total-price" data-subtotal="19.99">$19.99</span>
+                    </div>
+                    <button class="cart-item-remove" aria-label="Remove item">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </article>
+            </section>
+
+            <section class="cart-summary">
+                <div class="summary-box">
+                    <h3>Cart Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cartSubtotal">$222.99</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping:</span>
+                        <span id="cartShipping">$0</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <strong>Order Total:</strong>
+                        <strong id="cartTotal">$222.99</strong>
+                    </div>
+                    <a href="/html/buyingpage.html" class="btn primary checkout-btn">
+                        Proceed to Checkout
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                    <div class="summary-note">
+                        <i class="fa-solid fa-shield-halved"></i> Secure shopping and guaranteed quality.
+                    </div>
+                </div>
+                <a href="/html/products.html" class="continue-shopping">
+                    <i class="fa-solid fa-angle-left"></i> Continue Shopping
+                </a>
+            </section>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="links-area">
+            <div class="links-col">
+                <h4>LINKS</h4>
+                <a href="#about">About us</a>
+                <a href="#contact">Contact us</a>
+                <a href="#customer">Customer Service</a>
+                <a href="#faqs">FAQs</a>
+                <a href="#sitemap">Sitemap</a>
+            </div>
+
+            <div class="links-col">
+                <h4>INFORMATION</h4>
+                <a href="#terms">Terms of Service</a>
+                <a href="#refund">Refund policy</a>
+                <a href="#press">Press</a>
+            </div>
+
+            <div class="payments">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Pay">
+            </div>
+        </div>
+
+        <div class="bottom-row">
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="copyright">© 2025 Abokichi.</div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            const cartItemsWrap = document.querySelector('.cart-items-wrap');
+            const cartSubtotalEl = document.getElementById('cartSubtotal');
+            const cartTotalEl = document.getElementById('cartTotal');
+            const cartCountEl = document.getElementById('cartCount');
+
+            const formatPrice = (price) => `$${price.toFixed(2)}`;
+
+            function updateCartTotals() {
+                let subtotal = 0;
+                let totalItems = 0;
+
+                const items = document.querySelectorAll('.cart-item');
+
+                items.forEach(item => {
+                    const price = parseFloat(item.dataset.price);
+                    const qtyInput = item.querySelector('.qty-input');
+                    const qty = qtyInput ? parseInt(qtyInput.value, 10) : 0;
+
+                    const itemSubtotal = price * qty;
+                    subtotal += itemSubtotal;
+                    totalItems += qty;
+
+                    const totalDisplay = item.querySelector('.total-price');
+                    if (totalDisplay) {
+                        totalDisplay.textContent = formatPrice(itemSubtotal);
+                        totalDisplay.dataset.subtotal = itemSubtotal.toFixed(2);
+                    }
+                    item.dataset.qty = qty;
+                });
+
+                if (cartSubtotalEl) cartSubtotalEl.textContent = formatPrice(subtotal);
+                if (cartTotalEl) cartTotalEl.textContent = formatPrice(subtotal);
+                if (cartCountEl) cartCountEl.textContent = totalItems;
+
+                const pageTitleCount = document.querySelector('.page-title .count');
+                if (pageTitleCount) {
+                    pageTitleCount.textContent = `(${totalItems} item${totalItems !== 1 ? 's' : ''})`;
+                }
+
+                if (totalItems === 0) {
+                    if (cartItemsWrap) {
+                        cartItemsWrap.innerHTML = '<div class="empty-cart-message">Your cart is empty. <a href="/html/products.html">Start shopping now!</a></div>';
+                    }
+                    const summaryBox = document.querySelector('.cart-summary');
+                    if (summaryBox) summaryBox.style.display = 'none';
+                } else {
+                    const summaryBox = document.querySelector('.cart-summary');
+                    if (summaryBox) summaryBox.style.display = 'block';
+                }
+            }
+
+            if (cartItemsWrap) {
+                cartItemsWrap.addEventListener('click', (e) => {
+                    const item = e.target.closest('.cart-item');
+                    if (!item) return;
+
+                    const qtyInput = item.querySelector('.qty-input');
+                    if (!qtyInput) return;
+
+                    let currentQty = parseInt(qtyInput.value, 10);
+
+                    if (e.target.classList.contains('qty-plus')) {
+                        currentQty++;
+                        qtyInput.value = currentQty;
+                    } else if (e.target.classList.contains('qty-minus')) {
+                        if (currentQty > 1) {
+                            currentQty--;
+                            qtyInput.value = currentQty;
+                        }
+                    } else if (e.target.closest('.cart-item-remove')) {
+                        item.remove();
+                    } else {
+                        return;
+                    }
+
+                    updateCartTotals();
+                });
+            }
+
+            updateCartTotals();
+        })();
+    </script>
+</body>
+</html>

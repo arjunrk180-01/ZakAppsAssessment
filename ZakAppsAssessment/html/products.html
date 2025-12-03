@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOKICHI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="left-items">
+            <span>USD <i class="fa-solid fa-chevron-down"></i></span>
+            <a href="https://www.google.com/maps" target="_blank">
+                <span><i class="fa-solid fa-location-dot"></i> Stores</span>
+            </a>
+        </div>
+        <div class="right-items">Login/ Register</div>
+    </header>
+
+    <nav class="navbar">
+        <div class="logo"><a href="/html/index.html">ABOKICHI</a></div>
+        <ul class="nav-links">
+            <li><a href="/html/products.html">Shop</a></li>
+            <li><a href="#our-story">Our story</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#search"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#wishlist"><i class="fa-regular fa-heart"></i></a>
+            <a href="/html/cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+    </nav>
+
+    <div class="hero-banner">
+        <div class="hero-inner">
+            <div class="hero-title">PRODUCTS</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="products-header">
+            <div class="left">
+                <h2 class="page-title">Products <span class="count">(08)</span></h2>
+                <div class="controls">
+                    <button id="filterBtn" class="btn primary"><i class="fa-solid fa-filter"></i> Filter</button>
+                    <div class="view-toggle">
+                        <button id="gridBtn" class="icon-btn active" title="Grid"><i class="fa-solid fa-border-all"></i></button>
+                        <button id="listBtn" class="icon-btn" title="List"><i class="fa-solid fa-list"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right">
+                <label class="sort-label">Sorty By:</label>
+                <select id="sortSelect" class="sort-select">
+                    <option value="alpha">Alphabetically, A-Z</option>
+                    <option value="alpha-rev">Alphabetically, Z-A</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="rating-desc">Rating: High to Low</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="filterPanelFull" class="filter-panel-full" aria-hidden="true">
+            <div class="filter-inner">
+                <div class="filter-col">
+                    <h4>Rating</h4>
+                    <label><input type="radio" name="rating" value="5"> 5 Stars</label>
+                    <label><input type="radio" name="rating" value="4"> 4 Stars</label>
+                    <label><input type="radio" name="rating" value="3"> 3 Stars</label>
+                    <label><input type="radio" name="rating" value="0" checked> All Ratings</label>
+                </div>
+
+                <div class="filter-col">
+                    <h4>Product Type</h4>
+                    <label><input type="checkbox" class="ptype" value="okazu"> OKAZU</label>
+                    <label><input type="checkbox" class="ptype" value="miso"> Instant Miso Soup</label>
+                    <label><input type="checkbox" class="ptype" value="matcha"> Matcha</label>
+                </div>
+
+                <div class="filter-col" style="flex:1">
+                    <h4>Actions</h4>
+                    <div class="filter-actions-row">
+                        <button id="applyFilters" class="apply-btn">Apply Filters</button>
+                        <button id="clearFilters" class="clear-btn">Clear</button>
+                        <button id="closeFilter" class="close-btn">Close</button>
+                    </div>
+                    <p class="filter-note muted">Tip: you can combine rating + product type. Click <strong>Apply Filters</strong> to update the listing.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-wrap">
+            <div id="noResultsMessage" class="no-results">
+                No products available
+                <i class="fa-solid fa-face-frown"></i>
+            </div>
+
+            <div class="listing-grid">
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product1.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img1.png" alt="OKAZU Lovers Set">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">OKAZU Lovers Set (230mL/12 jars)</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$135.00</span>
+                        <span class="listing-old">$167.88</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">32 Reviews</span>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product2.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img2.png" alt="OKAZU Chili Miso">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">OKAZU - CHILI MISO - Japanese miso chili oil (230mL)</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$13.99</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">24 Reviews</span>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product3.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img3.png" alt="Instant Miso Soup">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">Instant Miso Soup Tasting Set with 4 Flavors</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$19.99</span>
+                        <span class="listing-old">$24.00</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">12 Reviews</span>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product4.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img4.png" alt="ABO Matcha">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">ABO Matcha: Uji matcha, Organic, Ceremonial grade</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$34.00</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">24 Reviews</span>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product4.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img4.png" alt="ABO Matcha">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">ABO Matcha: Uji matcha, Organic, Ceremonial grade</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$34.00</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">24 Reviews</span>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product3.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img3.png" alt="Instant Miso Soup">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">Instant Miso Soup Tasting Set with 4 Flavors</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$19.99</span>
+                        <span class="listing-old">$24.00</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">12 Reviews</span>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product1.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img1.png" alt="OKAZU Lovers Set">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">OKAZU Lovers Set (230mL/12 jars)</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$135.00</span>
+                        <span class="listing-old">$167.88</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">32 Reviews</span>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <a class="listing-link" href="/html/product2.html">
+                        <div class="listing-media">
+                            <img src="/assets/product-img2.png" alt="OKAZU Chili Miso">
+                        </div>
+                        <div class="listing-info">
+                            <h3 class="listing-title">OKAZU - CHILI MISO - Japanese miso chili oil (230mL)</h3>
+                        </div>
+                    </a>
+                    <div class="listing-price-box">
+                        <span class="listing-current">$13.99</span>
+                    </div>
+                    <div class="listing-meta">
+                        <div class="listing-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <span class="listing-reviews">24 Reviews</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        <div class="links-area">
+            <div class="links-col">
+                <h4>LINKS</h4>
+                <a href="#about">About us</a>
+                <a href="#contact">Contact us</a>
+                <a href="#customer">Customer Service</a>
+                <a href="#faqs">FAQs</a>
+                <a href="#sitemap">Sitemap</a>
+            </div>
+
+            <div class="links-col">
+                <h4>INFORMATION</h4>
+                <a href="#terms">Terms of Service</a>
+                <a href="#refund">Refund policy</a>
+                <a href="#press">Press</a>
+            </div>
+
+            <div class="payments">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Pay">
+            </div>
+        </div>
+
+        <div class="bottom-row">
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="copyright">© 2025 Abokichi.</div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            const filterBtn = document.getElementById('filterBtn');
+            const filterPanel = document.getElementById('filterPanelFull');
+            const closeFilter = document.getElementById('closeFilter');
+            const applyFiltersBtn = document.getElementById('applyFilters');
+            const clearFiltersBtn = document.getElementById('clearFilters');
+            const sortSelect = document.getElementById('sortSelect');
+            const grid = document.querySelector('.listing-grid');
+            const listingContainer = document.querySelector('.products-wrap');
+
+            let noResultsMessage = document.getElementById('noResultsMessage');
+            if (!noResultsMessage && listingContainer) {
+                noResultsMessage = document.createElement('div');
+                noResultsMessage.id = 'noResultsMessage';
+                noResultsMessage.className = 'no-results';
+                noResultsMessage.textContent = 'No products available.';
+                listingContainer.appendChild(noResultsMessage);
+            }
+
+            function openPanel() {
+                if (!filterPanel) return;
+                filterPanel.classList.add('open');
+                filterPanel.setAttribute('aria-hidden', 'false');
+                if (filterBtn) filterBtn.setAttribute('aria-expanded', 'true');
+                filterPanel.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+
+            function closePanel() {
+                if (!filterPanel) return;
+                filterPanel.classList.remove('open');
+                filterPanel.setAttribute('aria-hidden', 'true');
+                if (filterBtn) filterBtn.setAttribute('aria-expanded', 'false');
+            }
+
+            if (filterBtn) {
+                filterBtn.addEventListener('click', () => {
+                    if (!filterPanel) return;
+                    if (filterPanel.classList.contains('open')) closePanel();
+                    else openPanel();
+                });
+            }
+
+            if (closeFilter) closeFilter.addEventListener('click', closePanel);
+
+            function getRatingFromCard(card) {
+                if (!card) return 0;
+                return card.querySelectorAll('.fa-solid.fa-star').length;
+            }
+
+            function getTypeFromTitle(title) {
+                if (!title) return 'other';
+                title = title.toLowerCase();
+                if (title.includes('okazu')) return 'okazu';
+                if (title.includes('miso')) return 'miso';
+                if (title.includes('matcha')) return 'matcha';
+                return 'other';
+            }
+
+            function updateNoResultsMessage() {
+                if (!noResultsMessage) return;
+                const anyVisible = Array.from(document.querySelectorAll('.listing-card'))
+                    .some(c => c.style.display !== 'none');
+                noResultsMessage.style.display = anyVisible ? 'none' : 'block';
+            }
+
+            if (applyFiltersBtn) {
+                applyFiltersBtn.addEventListener('click', () => {
+                    const selectedRatingRaw = document.querySelector("input[name='rating']:checked");
+                    const selectedRating = selectedRatingRaw ? parseInt(selectedRatingRaw.value, 10) : 0;
+                    const selectedTypes = Array.from(document.querySelectorAll('.ptype:checked')).map(i => i.value);
+
+                    document.querySelectorAll('.listing-card').forEach(card => {
+                        const rating = getRatingFromCard(card);
+                        const title = (card.querySelector('.listing-title') || {}).innerText || '';
+                        const type = getTypeFromTitle(title);
+
+                        let show = true;
+
+                        if (selectedRating && rating !== selectedRating) {
+                            show = false;
+                        }
+
+                        if (selectedTypes.length && !selectedTypes.includes(type)) {
+                            show = false;
+                        }
+
+                        card.style.display = show ? 'block' : 'none';
+                    });
+
+                    updateNoResultsMessage();
+                    closePanel();
+                });
+            }
+
+            if (clearFiltersBtn) {
+                clearFiltersBtn.addEventListener('click', () => {
+                    const ratingInputs = document.querySelectorAll("input[name='rating']");
+                    ratingInputs.forEach(i => i.checked = i.value === '0');
+
+                    document.querySelectorAll('.ptype').forEach(cb => cb.checked = false);
+
+                    document.querySelectorAll('.listing-card').forEach(card => card.style.display = 'block');
+
+                    updateNoResultsMessage();
+                });
+            }
+
+            if (sortSelect && grid) {
+                sortSelect.addEventListener('change', function() {
+                    const sortType = this.value;
+                    const items = [...grid.children];
+
+                    items.sort((a, b) => {
+                        const titleA = (a.querySelector('.listing-title') || {}).innerText.trim().toLowerCase();
+                        const titleB = (b.querySelector('.listing-title') || {}).innerText.trim().toLowerCase();
+                        const priceA = parseFloat(((a.querySelector('.listing-current') || {}).innerText || '').replace('$', '')) || 0;
+                        const priceB = parseFloat(((b.querySelector('.listing-current') || {}).innerText || '').replace('$', '')) || 0;
+                        const ratingA = a.querySelectorAll('.fa-solid.fa-star').length;
+                        const ratingB = b.querySelectorAll('.fa-solid.fa-star').length;
+
+                        if (sortType === 'alpha') return titleA.localeCompare(titleB);
+                        if (sortType === 'alpha-rev') return titleB.localeCompare(titleA);
+                        if (sortType === 'price-asc') return priceA - priceB;
+                        if (sortType === 'price-desc') return priceB - priceA;
+                        if (sortType === 'rating-desc') return ratingB - ratingA;
+                        return 0;
+                    });
+
+                    grid.innerHTML = '';
+                    items.forEach(item => grid.appendChild(item));
+
+                    updateNoResultsMessage();
+                });
+            }
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closePanel();
+            });
+
+            document.addEventListener('DOMContentLoaded', updateNoResultsMessage);
+            updateNoResultsMessage();
+
+        })();
+    </script>
+</body>
+</html>

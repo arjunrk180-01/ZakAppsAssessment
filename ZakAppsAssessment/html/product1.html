@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOKICHI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="left-items">
+            <span>USD <i class="fa-solid fa-chevron-down"></i></span>
+            <a href="https://www.google.com/maps" target="_blank">
+                <span><i class="fa-solid fa-location-dot"></i> Stores</span>
+            </a>
+        </div>
+        <div class="right-items">Login/ Register</div>
+    </header>
+
+    <nav class="navbar">
+        <div class="logo"><a href="/html/index.html">ABOKICHI</a></div>
+        <ul class="nav-links">
+            <li><a href="/html/products.html">Shop</a></li>
+            <li><a href="#our-story">Our story</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#search"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#wishlist"><i class="fa-regular fa-heart"></i></a>
+            <a href="/html/cart.html" id="cartLink">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="breadcrumb"><a href="/html/products.html">Shop</a> > OKAZU Lovers Set (230mL/12 jars)</div>
+
+        <div class="product-grid">
+            <div class="gallery">
+                <div class="main-media" id="mainMedia">
+                    <img src="/assets/product-img1.png" alt="Product main">
+                </div>
+
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                    <div class="thumbs" id="thumbs">
+                        <div class="thumb active" data-src="/assets/product-img1.png"><img src="/assets/product-img1.png" alt="Product thumbnail 1"></div>
+                        <div class="thumb" data-src="/assets/product-img2.png"><img src="/assets/product-img2.png" alt="Product thumbnail 2"></div>
+                        <div class="thumb" data-src="/assets/product11.png"><img src="/assets/product11.png" alt="Product thumbnail 3"></div>
+                        <div class="thumb" data-src="/assets/product12.png"><img src="/assets/product12.png" alt="Product thumbnail 4"></div>
+                    </div>
+                    <div class="nav-arrows">
+                        <button id="prevThumb" aria-label="previous"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button id="nextThumb" aria-label="next"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <div>
+                    <div class="title">OKAZU Lovers Set (230mL/12 jars)</div>
+                    <div class="price-row">
+                        <div class="current-price">$135.00</div>
+                        <div class="old-price">$167.88</div>
+                    </div>
+                    <div class="stars-row">
+                        <div class="stars" aria-hidden="true">
+                            <i class="fa-solid fa-star" style="color: gold;"></i>
+                            <i class="fa-solid fa-star" style="color: gold;"></i>
+                            <i class="fa-solid fa-star" style="color: gold;"></i>
+                            <i class="fa-solid fa-star" style="color: gold;"></i>
+                            <i class="fa-solid fa-star" style="color: gold;"></i>
+                        </div>
+                        <div style="width:1px;height:28px;background:#eee"></div>
+                        <div class="reviews-count">32 Reviews</div>
+                    </div>
+                </div>
+
+                <div class="short-desc">
+                    Your new cooking BFF! You can add this to virtually everything. Try it on rice, on meat or tofu, in your burger, ramen and pretty much anything.
+                </div>
+
+                <div class="actions">
+                    <button class="btn">Add to Cart</button>
+                    <button class="btn primary"><a href="/html/buyingpage.html">Buy Now</a></button>
+                </div>
+
+                <div style="margin-top:10px">
+                    <div class="wishlist"><i class="fa-regular fa-heart"></i> WISHLIST</div>
+                </div>
+
+                <div class="share">
+                    <div style="font-weight:700;color:#222">SHARE:</div>
+                    <a href="#" aria-label="share facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="share twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="share pinterest"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+
+                <div class="tabs">
+                    <div class="tab-nav" role="tablist">
+                        <button class="tab-btn active" data-tab="description">DESCRIPTION</button>
+                        <button class="tab-btn" data-tab="reviews">REVIEWS</button>
+                        <button class="tab-btn" data-tab="videos">VIDEOS</button>
+                        <button class="tab-btn" data-tab="comments">COMMENTS</button>
+                    </div>
+
+                    <div class="tab-content-wrapper">
+                        <div id="description" class="tab-content" style="display:block">
+                            <div class="tab-grid">
+                                <p>Your new cooking BFF! You can add this to virtually everything. Try it on rice, on meat or tofu, in your burger, ramen and pretty much anything. These award winning products will have your taste buds lingering for more...and potentially create an addiction.</p>
+                                <p>Chili OKAZU is an umami-rich chili, miso, and sesame oil based condiment often eaten with rice in Japan, which can also be used to top chicken, burgers, fish, eggs, potatoes, and more. Use it as a marinade or as an ingredient in your own homemade salad dressing, this condiment is versatile and we encourage you to experiment.</p>
+                                
+                                <h3>Ingredients</h3>
+                                <p>Chili OKAZU is an umami-rich chili, miso, and sesame oil based condiment often eaten with rice in Japan. Key ingredients include: soybean oil, sesame oil, miso (water, soybeans, rice, salt, alcohol), chili flakes, garlic, ginger, sugar, sea salt.</p>
+                                <p><em>(Note: Always refer to the product packaging for the most accurate and up-to-date ingredient list and allergen information.)</em></p>
+
+                                <h3>Usage</h3>
+                                <p>This versatile condiment can be used in numerous ways:</p>
+                                <ul>
+                                    <li><strong>Topping:</strong> Spoon directly over rice, noodles, eggs, or avocado toast.</li>
+                                    <li><strong>Marinade:</strong> Use to marinate chicken, fish, tofu, or vegetables before cooking.</li>
+                                    <li><strong>Stir-fry base:</strong> Add a spoonful to your stir-fries for a depth of flavor.</li>
+                                    <li><strong>Dressing:</strong> Mix with a little vinegar or citrus juice for a vibrant salad dressing.</li>
+                                    <li><strong>Sandwiches & Burgers:</strong> Spread on your favorite sandwiches, burgers, or wraps for an extra kick.</li>
+                                    <li><strong>Dipping Sauce:</strong> Combine with soy sauce or mayonnaise for a quick and easy dipping sauce.</li>
+                                </ul>
+
+                                <p>OKAZU gained an initial following at farmers' markets in Toronto and has been featured in The Toronto Star, The National Post, Toronto Life, FoodiePages and a winner of the Foodie Pick Awards.</p>
+                            </div>
+                        </div>
+
+                        <div id="reviews" class="tab-content" style="display:none">
+                            <div class="tab-grid">
+                                <p style="font-weight:700">Customer Reviews</p>
+                                <div class="reviews-list" id="reviewsList">
+                                    <article class="review">
+                                        <div class="rev-head">
+                                            <strong>Priya K.</strong> <span class="rev-rating">⭐⭐⭐⭐⭐</span>
+                                            <div class="rev-meta">March 5, 2025</div>
+                                        </div>
+                                        <div class="rev-body">Absolutely love this! Great depth of flavour, perfect on rice and noodles.</div>
+                                    </article>
+
+                                    <article class="review">
+                                        <div class="rev-head">
+                                            <strong>Rahul S.</strong> <span class="rev-rating">⭐⭐⭐⭐</span>
+                                            <div class="rev-meta">Feb 12, 2025</div>
+                                        </div>
+                                        <div class="rev-body">Very tasty. A bit spicy for me but still good. Would buy again.</div>
+                                    </article>
+
+                                    <article class="review">
+                                        <div class="rev-head">
+                                            <strong>Sneha M.</strong> <span class="rev-rating">⭐⭐⭐⭐⭐</span>
+                                            <div class="rev-meta">Jan 21, 2025</div>
+                                        </div>
+                                        <div class="rev-body">Amazing condiment. Adds umami to everything.</div>
+                                    </article>
+                                </div>
+
+                                <hr style="margin:18px 0;border:none;border-top:1px solid #eee">
+
+                                <div class="review-form">
+                                    <h4 style="margin:0 0 12px 0">Add a review</h4>
+                                    <form id="addReviewForm">
+                                        <div style="display:flex;gap:12px;margin-bottom:8px">
+                                            <input id="revName" required placeholder="Your name" style="flex:1;padding:10px;border:1px solid #ddd;border-radius:4px">
+                                            <select id="revRating" style="padding:10px;border:1px solid #ddd;border-radius:4px">
+                                                <option value="5">5 ★★★★★</option>
+                                                <option value="4">4 ★★★★☆</option>
+                                                <option value="3">3 ★★★☆☆</option>
+                                                <option value="2">2 ★★☆☆☆</option>
+                                                <option value="1">1 ★☆☆☆☆</option>
+                                            </select>
+                                        </div>
+
+                                        <textarea id="revText" required placeholder="Write your review" style="width:100%;min-height:100px;padding:10px;border:1px solid #ddd;border-radius:4px"></textarea>
+
+                                        <div style="margin-top:10px;display:flex;gap:10px">
+                                            <button type="submit" class="btn">Submit review</button>
+                                            <button type="button" id="cancelReview" class="btn" style="background:transparent;border:1px solid #ddd">Cancel</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="videos" class="tab-content" style="display:none">
+                            <div class="tab-grid">
+                                <p style="font-weight:700">Videos</p>
+                                <video controls width="100%" style="max-width:600px;border:1px solid #ddd;border-radius:4px">
+                                    <source src="/assets/Font_Explanation_Video_Generated.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+
+                        <div id="comments" class="tab-content" style="display:none">
+                            <div class="tab-grid">
+                                <p style="font-weight:700">Comments</p>
+                                <p style="color:var(--muted)">No comments yet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            const main = document.getElementById('mainMedia').querySelector('img');
+            const thumbs = Array.from(document.querySelectorAll('.thumb'));
+            let idx = 0;
+
+            function setActive(i) {
+                thumbs.forEach(t => t.classList.remove('active'));
+                const t = thumbs[i];
+                if (!t) return;
+                t.classList.add('active');
+                const src = t.dataset.src;
+                main.src = src;
+                idx = i;
+            }
+
+            thumbs.forEach((t, i) => {
+                t.addEventListener('click', () => setActive(i));
+            });
+
+            document.getElementById('prevThumb').addEventListener('click', () => {
+                const next = (idx - 1 + thumbs.length) % thumbs.length;
+                setActive(next);
+            });
+
+            document.getElementById('nextThumb').addEventListener('click', () => {
+                const next = (idx + 1) % thumbs.length;
+                setActive(next);
+            });
+
+            const tabs = Array.from(document.querySelectorAll('.tab-btn'));
+
+            function showTab(name) {
+                document.querySelectorAll('.tab-content').forEach(c => c.style.display = 'none');
+                document.getElementById(name).style.display = 'block';
+                tabs.forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+            }
+
+            tabs.forEach(b => b.addEventListener('click', () => showTab(b.dataset.tab)));
+
+            const wishlist = document.querySelector('.wishlist');
+            wishlist.addEventListener('click', () => {
+                wishlist.querySelector('i').classList.toggle('fa-solid');
+                wishlist.querySelector('i').classList.toggle('fa-regular');
+            });
+
+            const addReviewForm = document.getElementById('addReviewForm');
+            if (addReviewForm) {
+                addReviewForm.addEventListener('submit', function(event) {
+                    event.preventDefault();
+                    alert('Review submitted! (This is a demo, no actual submission)');
+                    addReviewForm.reset();
+                });
+            }
+
+            const cancelReviewButton = document.getElementById('cancelReview');
+            if (cancelReviewButton) {
+                cancelReviewButton.addEventListener('click', function() {
+                    addReviewForm.reset();
+                });
+            }
+        })();
+
+        const addToCartBtn = document.querySelector('.actions .btn:not(.primary)');
+        const cartCountSpan = document.getElementById('cartCount');
+        let cartItems = 0;
+
+        function updateCartDisplay() {
+            cartCountSpan.textContent = cartItems;
+            if (cartItems > 0) {
+                cartCountSpan.classList.add('visible');
+            } else {
+                cartCountSpan.classList.remove('visible');
+            }
+        }
+
+        if (addToCartBtn) {
+            addToCartBtn.addEventListener('click', () => {
+                cartItems++;
+                updateCartDisplay();
+                console.log(`Items in cart: ${cartItems}`);
+            });
+        }
+
+        updateCartDisplay();
+    </script>
+
+    <footer class="site-footer">
+        <div class="links-area">
+            <div class="links-col">
+                <h4>LINKS</h4>
+                <a href="#about">About us</a>
+                <a href="#contact">Contact us</a>
+                <a href="#customer">Customer Service</a>
+                <a href="#faqs">FAQs</a>
+                <a href="#sitemap">Sitemap</a>
+            </div>
+
+            <div class="links-col">
+                <h4>INFORMATION</h4>
+                <a href="#terms">Terms of Service</a>
+                <a href="#refund">Refund policy</a>
+                <a href="#press">Press</a>
+            </div>
+
+            <div class="payments">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Pay">
+            </div>
+        </div>
+
+        <div class="bottom-row">
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="copyright">© 2025 Abokichi.</div>
+        </div>
+    </footer>
+</body>
+</html>
